@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-162701-FD57-EndpointInsertionInAnOrdinalSum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7eadbc64b388c8af903a0b00986d5d62b752df3f01985a03dbd1d419164d5113",
+      "source": {
+        "revision": "07cf77402c2e574bbf365788b250851223571135",
+        "path": "README.md",
+        "sha256": "654f0dc8220b1dd69b781a12d4ea89d72d2901477f27f2080193d447b77ba0a7",
+        "authors": [
+          "Benoît Vignali"
+        ],
+        "locator": "Section 6, page 5, insertion in an ordinal sum",
+        "prior_credit": "Vignali gives this result in the discussion of incomparable pairs. Swee Hong Chan and Igor Pak had posed the earlier general endpoint problem."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose $x,y$ are incomparable and $Q=P-\\{x,y\\}=D\\oplus U$ is an ordinal sum with $k=|D|$, $m=|U|$. Let $U$ be precisely the strict successors of $x$ and $D$ the strict predecessors of $y$. Then $e(P)=((k+1)(m+1)+1)e(Q)$, $e(P-x)=(m+1)e(Q)$, $e(P-y)=(k+1)e(Q)$ and $r(P)=(1+1/((k+1)(m+1)))(k+m+1)/(k+m+2)$.",
+          "title": "Endpoint insertion into an ordinal sum",
+          "value": "Compute the correlation without restricting the two internal orders."
+        },
+        "zh": {
+          "statement": "设 $x,y$ 不可比，$Q=P-\\{x,y\\}=D\\oplus U$ 为序和，$k=|D|$，$m=|U|$，$U$ 恰为 $x$ 的严格后继集，$D$ 恰为 $y$ 的严格前驱集。则 $e(P)=((k+1)(m+1)+1)e(Q)$，$e(P-x)=(m+1)e(Q)$，$e(P-y)=(k+1)e(Q)$，且 $r(P)=(1+1/((k+1)(m+1)))(k+m+1)/(k+m+2)$。",
+          "title": "序和中的端点插入",
+          "value": "在不限制两部分内部偏序的前提下计算相关比。"
+        }
+      }
+    }
+  }
 }
