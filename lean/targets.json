@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "7eadbc64b388c8af903a0b00986d5d62b752df3f01985a03dbd1d419164d5113",
-      "source": {
-        "revision": "07cf77402c2e574bbf365788b250851223571135",
-        "path": "README.md",
-        "sha256": "654f0dc8220b1dd69b781a12d4ea89d72d2901477f27f2080193d447b77ba0a7",
-        "authors": [
-          "Benoît Vignali"
-        ],
-        "locator": "Section 6, page 5, insertion in an ordinal sum",
-        "prior_credit": "Vignali gives this result in the discussion of incomparable pairs. Swee Hong Chan and Igor Pak had posed the earlier general endpoint problem."
-      },
       "reading": {
         "en": {
           "statement": "Suppose $x,y$ are incomparable and $Q=P-\\{x,y\\}=D\\oplus U$ is an ordinal sum with $k=|D|$, $m=|U|$. Let $U$ be precisely the strict successors of $x$ and $D$ the strict predecessors of $y$. Then $e(P)=((k+1)(m+1)+1)e(Q)$, $e(P-x)=(m+1)e(Q)$, $e(P-y)=(k+1)e(Q)$ and $r(P)=(1+1/((k+1)(m+1)))(k+m+1)/(k+m+2)$.",
@@ -35,7 +23,43 @@
           "title": "序和中的端点插入",
           "value": "在不限制两部分内部偏序的前提下计算相关比。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Allow either or both parts empty. When both are empty there are two possible endpoint orders and e(Q)=1.",
+        "correspondence": {
+          "conclusion": "Suppose $x,y$ are incomparable and $Q=P-\\{x,y\\}=D\\oplus U$ is an ordinal sum with $k=|D|$, $m=|U|$. Let $U$ be precisely the strict successors of $x$ and $D$ the strict predecessors of $y$. Then $e(P)=((k+1)(m+1)+1)e(Q)$, $e(P-x)=(m+1)e(Q)$, $e(P-y)=(k+1)e(Q)$ and $r(P)=(1+1/((k+1)(m+1)))(k+m+1)/(k+m+2)$.",
+          "correspondence": "The two Finset erasures are induced deletions. Division uses real numbers. Every finite partial order has a linear extension, so both factors in the denominator are positive. Allow either or both parts empty. When both are empty there are two possible endpoint orders and e(Q)=1.",
+          "definitions": "LinExt uses bijections from the finite subset to the initial segment of natural numbers respecting strict order. numLE counts them via Nat.card. R uses the two endpoint deletions and their joint deletion. The function r multiplies R by (n−1)/n.",
+          "hypotheses": "OrdinalFamily partitions the joint deletion into D and U, orders every member of D below every member of U and fixes the strict upper and lower sets.",
+          "reviewer": "site-review-2LNHP-wXeIIZoEsLtuHxGrgeRYcjXSzo0-r-3YXNRos",
+          "scope": "Section 6, page 5, insertion in an ordinal sum in the pinned edition.",
+          "source_statement": "Suppose $x,y$ are incomparable and $Q=P-\\{x,y\\}=D\\oplus U$ is an ordinal sum with $k=|D|$, $m=|U|$. Let $U$ be precisely the strict successors of $x$ and $D$ the strict predecessors of $y$. Then $e(P)=((k+1)(m+1)+1)e(Q)$, $e(P-x)=(m+1)e(Q)$, $e(P-y)=(k+1)e(Q)$ and $r(P)=(1+1/((k+1)(m+1)))(k+m+1)/(k+m+2)$."
+        },
+        "dependencies": "Definitions of finite orders and endpoint ratios on pages 1 and 2. The target assumes no correlation theorem. The written argument is cited separately.",
+        "domains": "Let $e(S)$ count linear extensions of a finite poset $S$, with $e(\\varnothing)=1$. Let $n=|P|\\ge 2$ and let $x,y$ be distinct, respectively minimal and maximal in $P$. All deletions are induced orders. Put $R(P;x,y)=e(P)e(P-x-y)/(e(P-x)e(P-y))$ and $r(P;x,y)=(n-1)R(P;x,y)/n$. Suppress $x,y$ when fixed.",
+        "evidence": {
+          "audit_sha256": "2f3331b489b6a95c00f6799f42bdd2870a7d0a63b7234ed887922ef40db0983f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "07cb46320baa293c9d949d87e1ebdb09299413500d9b65ce4b6c71c19f39746b"
+        },
+        "nonvacuity": "Allow either or both parts empty. When both are empty there are two possible endpoint orders and e(Q)=1.",
+        "preparer": "site-publication-07cf77402c2e574bbf365788b250851223571135",
+        "reviewer": "site-review-2LNHP-wXeIIZoEsLtuHxGrgeRYcjXSzo0-r-3YXNRos",
+        "source_sha256": "654f0dc8220b1dd69b781a12d4ea89d72d2901477f27f2080193d447b77ba0a7",
+        "target_digest": "7eadbc64b388c8af903a0b00986d5d62b752df3f01985a03dbd1d419164d5113"
+      },
+      "source": {
+        "authors": [
+          "Benoît Vignali"
+        ],
+        "locator": "Section 6, page 5, insertion in an ordinal sum",
+        "path": "README.md",
+        "prior_credit": "Vignali gives this result in the discussion of incomparable pairs. Swee Hong Chan and Igor Pak had posed the earlier general endpoint problem.",
+        "revision": "07cf77402c2e574bbf365788b250851223571135",
+        "sha256": "654f0dc8220b1dd69b781a12d4ea89d72d2901477f27f2080193d447b77ba0a7"
+      },
+      "state": "ready",
+      "target_digest": "7eadbc64b388c8af903a0b00986d5d62b752df3f01985a03dbd1d419164d5113"
     }
   }
 }

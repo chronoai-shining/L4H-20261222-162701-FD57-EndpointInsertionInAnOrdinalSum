@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "When both parts are empty there are two orders of the incomparable endpoints and one order after either deletion. When one part is empty, the boundary still accounts for the extra admissible relative order.",
+      "clause": "main",
+      "conclusion": "For each fixed extension of the ordinal sum, the two insertion positions give the product of the incremented part sizes, plus one additional relative order when both use the common boundary. The individual deletion counts and ratio follow.",
+      "definitions": "LinExt uses order-preserving bijections from the finite induced subtype to a finite initial segment. Every finite partial order has a linear extension and the empty order has exactly one, so the ratios on the stated endpoints have positive denominators. OrdinalFamily specifies a disjoint union after deleting both endpoints and requires every first-part vertex strictly below every second-part vertex.",
+      "dependencies": "The statement is expressed using finite induced subsets, disjointness, comparison in a partial order, Nat.card of linear extension permutations, and real arithmetic. No insertion result is assumed.",
+      "hypotheses": "The marked endpoints are incomparable; the successors of the minimal endpoint and predecessors of the maximal endpoint are precisely the respective parts. This forbids additional comparisons involving the marked endpoints.",
+      "nonvacuity": "Independent enumeration tested both empty parts, one empty part, equal parts of one and two elements and unequal nonempty parts. With two antichain vertices in each part, the whole and deletion counts are forty, four, twelve and twelve.",
+      "quantifiers": "All finite induced subsets, the two parts and their eligible endpoints are universally quantified; part sizes can be zero and there is no internal-order restriction.",
+      "scope_and_credit": "Benoit Vignali, fixed first edition, Section 6. The main weak bound and equality case are credited to the author and the underlying Chan and Pak question as specified in the introduction and Appendix A.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "07cb46320baa293c9d949d87e1ebdb09299413500d9b65ce4b6c71c19f39746b",
+  "repository": "lean4human/L4H-20261222-162701-FD57-EndpointInsertionInAnOrdinalSum",
+  "reviewer_operation": "site-review-2LNHP-wXeIIZoEsLtuHxGrgeRYcjXSzo0-r-3YXNRos",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The insertion formula counts both marked endpoints relative to a fixed linear extension of the ordinal sum. There are one more than the first part size positions for the minimal endpoint and one more than the second part size positions for the maximal endpoint. The shared boundary has two relative orders instead of one. Removing either endpoint gives its complementary one-endpoint insertion factor. Cancelling positive extension counts yields the normalized ratio expression. All corresponding hypotheses, finite orders, counting functions, conclusion and boundary cases are present in the standalone Lean statement.",
+  "source_digest": "654f0dc8220b1dd69b781a12d4ea89d72d2901477f27f2080193d447b77ba0a7",
+  "target_id": "proposition"
+}
